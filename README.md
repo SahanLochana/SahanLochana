@@ -67,7 +67,7 @@ open_to: Internships, Open Source, & Interesting Collaborations
 
 <!-- Replace REPO_NAME_1 and REPO_NAME_2 with your public repository names -->
 <p align="center">
-  <a href="https://github.com/SahanLochana/REPO_NAME_1">
+  <a href="https://github.com/SahanLochana/vault-money-manager-app">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=SahanLochana&repo=REPO_NAME_1&theme=chartreuse-dark&hide_border=true" alt="Featured Project 1" />
   </a>
   <a href="https://github.com/SahanLochana/REPO_NAME_2">
